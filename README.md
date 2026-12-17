@@ -23,11 +23,13 @@ All content is illustrative sample material — events are not real announcement
 
 *Events — sample event cards.*
 
-| ECHO helper | Homepage on mobile |
-| :---: | :---: |
-| <img src="screenshots/echo.png" alt="ECHO chat panel showing a sample courses answer" width="320"> | <img src="screenshots/home-mobile.png" alt="Let's Learn homepage on a mobile screen" width="250"> |
+<img src="screenshots/echo.png" alt="ECHO chat panel showing a sample courses answer" width="320">
 
-*ECHO with a sample conversation (left) and the homepage on a phone-sized screen (right).*
+*ECHO with a sample conversation.*
+
+<img src="screenshots/home-mobile.png" alt="Let's Learn homepage on a mobile screen" width="250">
+
+*Homepage on a phone-sized screen.*
 
 ## Pages and features
 
@@ -88,6 +90,10 @@ Let's Learn/
 │   └── home-mobile.png
 └── README.md
 ```
+
+## View Online
+
+Visit <https://lets-learn-web.vercel.app/>.
 
 ## Run locally
 
