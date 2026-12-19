@@ -4,11 +4,6 @@ A static, four-page learning website for exploring school subjects, browsing sam
 
 All content is illustrative sample material — events are not real announcements, and the registration form does not send or save anything.
 
-## Reports
-
-- [Testing Report (Draft)](docs/Testing-Report-Draft.pdf) — verification results, screenshots, issues and fixes, plus checks still pending manual review.
-- [Reflection](docs/Reflection.pdf) — student reflection on what was learned while building and testing the site.
-
 ## Screenshots
 
 ![Let's Learn homepage with hero section and subject orbit](screenshots/home.png)
@@ -113,3 +108,9 @@ DM Sans is loaded from Google Fonts, so an internet connection is needed for the
 
 - Open [`tests/echo-engine.test.html`](tests/echo-engine.test.html) in a browser to run the ECHO engine tests.
 - See the [Testing Report (Draft)](docs/Testing-Report-Draft.pdf) for responsive, functional, touch, reduced-motion and accessibility findings, along with the remaining manual checks.
+
+
+## Reports
+
+- [Testing Report (Draft)](docs/Testing-Report-Draft.pdf) — verification results, screenshots, issues and fixes, plus checks still pending manual review.
+- [Reflection](docs/Reflection.pdf) — student reflection on what was learned while building and testing the site.
